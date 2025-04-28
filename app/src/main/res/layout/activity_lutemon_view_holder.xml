@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="8dp">
+
+<TextView
+    android:id="@+id/nameText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Lutemon Name"
+    android:textSize="18sp" />
+
+<TextView
+    android:id="@+id/attackText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Attack"
+    android:textSize="16sp" />
+
+<TextView
+    android:id="@+id/defenceText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Defence"
+    android:textSize="16sp" />
+
+<TextView
+    android:id="@+id/healthText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="HP"
+    android:textSize="16sp"/>
+
+<TextView
+    android:id="@+id/experienceText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="EXP"
+    android:textSize="16sp"/>
+</LinearLayout>
